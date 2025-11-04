@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kyle M's Hobbies and Interests">
+    <title>Kyle M - Hobbies</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="CSS/section-styles.css">
+    <link rel="stylesheet" href="CSS/headings.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="js/navigation.js" defer></script>
+    <style>
+        .hobbies-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hobby-section {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(5px);
+            transition: transform 0.3s ease;
+        }
+
+        .hobby-section:hover {
+            transform: translateY(-5px);
+        }
+
+        .hobby-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hobby-header i {
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        .hobby-header h2 {
+            margin: 0;
+            color: var(--primary-color);
+        }
+
+        .hobby-content {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .hobby-text {
+            flex: 1;
+        }
+
+        .hobby-image-placeholder {
+            width: 300px;
+            height: 200px;
+            background: var(--primary-color);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            text-align: center;
+        }
+
+        .page-title {
+            text-align: center;
+            color: white;
+            margin: 2rem 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .hobby-content {
+                flex-direction: column;
+            }
+
+            .hobby-image-placeholder {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Menu -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="discover.html">Discover UMD</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="game.html">Game</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="page-title">
+            <h1>My Hobbies & Interests</h1>
+            <p>The activities that keep me balanced and energized</p>
+        </div>
+
+        <div class="hobbies-container">
+            <!-- Basketball Section -->
+            <div class="hobby-section">
+                <div class="hobby-header">
+                    <i class="fas fa-basketball-ball"></i>
+                    <h2>Basketball</h2>
+                </div>
+                <div class="hobby-content">
+                    <div class="hobby-text">
+                        <p>Basketball has been a significant part of my life, offering both physical exercise and a way to develop teamwork skills. Whether it's playing pickup games with friends or practicing my shots, it's a sport that keeps me active and competitive.</p>
+                        <p>The game teaches valuable lessons about teamwork, strategy, and perseverance that carry over into other aspects of life.</p>
+                    </div>
+                    <div class="hobby-image-placeholder">
+                        [Add your basketball image here]
+                    </div>
+                </div>
+            </div>
+
+            <!-- Working Out Section -->
+            <div class="hobby-section">
+                <div class="hobby-header">
+                    <i class="fas fa-dumbbell"></i>
+                    <h2>Fitness & Working Out</h2>
+                </div>
+                <div class="hobby-content">
+                    <div class="hobby-text">
+                        <p>Maintaining physical fitness is a key part of my daily routine. Regular workouts help me stay energized, focused, and maintain a healthy work-life balance.</p>
+                        <p>I enjoy creating and following workout routines that challenge me and help me achieve my fitness goals.</p>
+                    </div>
+                    <div class="hobby-image-placeholder">
+                        [Add your workout image here]
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hiking Section -->
+            <div class="hobby-section">
+                <div class="hobby-header">
+                    <i class="fas fa-hiking"></i>
+                    <h2>Hiking</h2>
+                </div>
+                <div class="hobby-content">
+                    <div class="hobby-text">
+                        <p>Exploring nature through hiking provides me with both physical exercise and mental refreshment. Minnesota's diverse landscapes offer countless beautiful trails to discover.</p>
+                        <p>Each hike is a new adventure, offering unique views and a chance to disconnect from the digital world and connect with nature.</p>
+                    </div>
+                    <div class="hobby-image-placeholder">
+                        [Add your hiking image here]
+                    </div>
+                </div>
+            </div>
+
+            <!-- Puzzles Section -->
+            <div class="hobby-section">
+                <div class="hobby-header">
+                    <i class="fas fa-puzzle-piece"></i>
+                    <h2>Puzzles</h2>
+                </div>
+                <div class="hobby-content">
+                    <div class="hobby-text">
+                        <p>Solving puzzles is a great way to exercise my mind and analytical thinking skills. Whether it's jigsaw puzzles, logic games, or brain teasers, I enjoy the challenge of problem-solving.</p>
+                        <p>This hobby complements my accounting studies by keeping my mind sharp and improving my pattern recognition abilities.</p>
+                    </div>
+                    <div class="hobby-image-placeholder">
+                        [Add your puzzle image here]
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Activities Section -->
+            <div class="hobby-section">
+                <div class="hobby-header">
+                    <i class="fas fa-users"></i>
+                    <h2>Spending Time with Friends</h2>
+                </div>
+                <div class="hobby-content">
+                    <div class="hobby-text">
+                        <p>Building and maintaining friendships is an essential part of my life. Whether it's playing sports together, studying, or just hanging out, these social connections make college life more enjoyable.</p>
+                        <p>I value the diverse perspectives and experiences that my friendships bring, making every gathering a chance to learn and grow together.</p>
+                    </div>
+                    <div class="hobby-image-placeholder">
+                        [Add your friends/social image here]
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-nav">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="career.html">Career</a>
+                <a href="hobbies.html">Hobbies</a>
+            </div>
+            <p class="copyright">&copy; 2025 Kyle M. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

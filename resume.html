@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kyle M's Professional Resume">
+    <title>Kyle M - Resume</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="CSS/section-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .resume-container {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(5px);
+            margin: 2rem auto;
+            max-width: 800px;
+        }
+
+        .resume-header {
+            text-align: center;
+            color: white;
+            margin-bottom: 2rem;
+        }
+
+        .resume-actions {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .resume-button {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .resume-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .resume-button.download {
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+        }
+
+        .resume-frame {
+            width: 100%;
+            height: 800px;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Menu -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="discover.html">Discover UMD</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="game.html">Game</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="resume-header">
+            <h1>My Resume</h1>
+            <p>Professional Experience & Qualifications</p>
+        </section>
+
+        <div class="resume-actions">
+            <a href="files/Kyle Meles Resume 2025.docx" download class="resume-button download">
+                <i class="fas fa-download"></i> Download Resume
+            </a>
+            <a href="files/Kyle Meles Resume 2025.docx" target="_blank" class="resume-button">
+                <i class="fas fa-external-link-alt"></i> Open in New Tab
+            </a>
+        </div>
+
+        <div class="resume-container">
+            <iframe src="https://view.officeapps.live.com/op/embed.aspx?src=https://yourwebsite.com/files/Kyle Meles Resume 2025.docx" 
+                    class="resume-frame" 
+                    title="Resume Preview">
+                <p>Your browser doesn't support iframes. You can <a href="files/Kyle Meles Resume 2025.docx">download the resume</a> instead.</p>
+            </iframe>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-nav">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="career.html">Career</a>
+                <a href="hobbies.html">Hobbies</a>
+            </div>
+            <p class="copyright">&copy; 2025 Kyle M. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
